@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="nightsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2b3a4a"/>
+      <stop offset="100%" stop-color="#5c6b4f"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bcd0c9"/>
+      <stop offset="100%" stop-color="#8aa79c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#nightsky)"/>
+  <circle cx="650" cy="100" r="40" fill="#f3e9c9" opacity="0.9"/>
+  <circle cx="120" cy="80" r="2" fill="#fff"/>
+  <circle cx="200" cy="140" r="2" fill="#fff"/>
+  <circle cx="300" cy="60" r="2" fill="#fff"/>
+  <circle cx="420" cy="110" r="2" fill="#fff"/>
+  <circle cx="500" cy="50" r="2" fill="#fff"/>
+
+  <!-- mountain backdrop -->
+  <polygon points="0,300 250,160 500,300" fill="#3f4a36" opacity="0.7"/>
+  <polygon points="350,300 600,180 800,300" fill="#4f5d47" opacity="0.7"/>
+
+  <!-- bath -->
+  <ellipse cx="400" cy="430" rx="320" ry="120" fill="url(#water)"/>
+  <ellipse cx="400" cy="430" rx="320" ry="120" fill="none" stroke="#5a564a" stroke-width="6"/>
+
+  <!-- rocks -->
+  <ellipse cx="140" cy="340" rx="50" ry="30" fill="#6b6354"/>
+  <ellipse cx="660" cy="350" rx="60" ry="34" fill="#6b6354"/>
+  <ellipse cx="400" cy="300" rx="40" ry="22" fill="#6b6354"/>
+
+  <!-- steam -->
+  <g fill="#ffffff" opacity="0.5">
+    <ellipse cx="300" cy="380" rx="18" ry="34"/>
+    <ellipse cx="420" cy="360" rx="20" ry="40"/>
+    <ellipse cx="520" cy="390" rx="16" ry="30"/>
+  </g>
+</svg>

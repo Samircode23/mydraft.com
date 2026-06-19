@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="gsky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dfeae0"/>
+      <stop offset="100%" stop-color="#f3efe0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#gsky)"/>
+  <rect x="0" y="420" width="800" height="180" fill="#8c9a7a"/>
+
+  <!-- pond -->
+  <ellipse cx="420" cy="470" rx="260" ry="60" fill="#9fb9c9"/>
+
+  <!-- stepping stones -->
+  <ellipse cx="260" cy="450" rx="16" ry="8" fill="#6b6354"/>
+  <ellipse cx="300" cy="465" rx="16" ry="8" fill="#6b6354"/>
+  <ellipse cx="345" cy="450" rx="16" ry="8" fill="#6b6354"/>
+
+  <!-- stone lantern -->
+  <g>
+    <rect x="120" y="380" width="14" height="40" fill="#7a766a"/>
+    <rect x="105" y="355" width="44" height="28" rx="4" fill="#8a867a"/>
+    <polygon points="100,355 154,355 127,335" fill="#8a867a"/>
+    <circle cx="127" cy="368" r="6" fill="#f3e2b0"/>
+  </g>
+
+  <!-- maple tree -->
+  <g>
+    <rect x="610" y="320" width="16" height="100" fill="#5a4a32"/>
+    <circle cx="600" cy="290" r="50" fill="#b3523a"/>
+    <circle cx="650" cy="300" r="40" fill="#c4684f"/>
+    <circle cx="630" cy="260" r="36" fill="#a8462e"/>
+  </g>
+
+  <!-- pine tree -->
+  <g fill="#4f5d47">
+    <polygon points="220,420 260,330 300,420"/>
+    <polygon points="230,440 260,360 290,440"/>
+    <rect x="252" y="420" width="16" height="20" fill="#5a4a32"/>
+  </g>
+
+  <!-- bamboo -->
+  <g stroke="#7a8c6f" stroke-width="6" fill="none">
+    <line x1="500" y1="420" x2="500" y2="300"/>
+    <line x1="520" y1="420" x2="520" y2="280"/>
+    <line x1="540" y1="420" x2="540" y2="310"/>
+  </g>
+</svg>

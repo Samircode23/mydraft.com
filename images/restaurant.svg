@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="rest" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3a352b"/>
+      <stop offset="100%" stop-color="#2b2924"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#rest)"/>
+
+  <!-- window strip with evening view -->
+  <rect x="0" y="40" width="800" height="160" fill="#5c6b4f" opacity="0.5"/>
+  <circle cx="700" cy="100" r="26" fill="#f3e2b0" opacity="0.8"/>
+
+  <!-- hanging lights -->
+  <line x1="200" y1="0" x2="200" y2="120" stroke="#9c8a5e" stroke-width="3"/>
+  <circle cx="200" cy="130" r="16" fill="#f3e2b0"/>
+  <line x1="400" y1="0" x2="400" y2="140" stroke="#9c8a5e" stroke-width="3"/>
+  <circle cx="400" cy="150" r="16" fill="#f3e2b0"/>
+  <line x1="600" y1="0" x2="600" y2="120" stroke="#9c8a5e" stroke-width="3"/>
+  <circle cx="600" cy="130" r="16" fill="#f3e2b0"/>
+
+  <!-- table -->
+  <ellipse cx="400" cy="430" rx="240" ry="60" fill="#5a4a32"/>
+  <ellipse cx="400" cy="420" rx="240" ry="60" fill="#7a6248"/>
+
+  <!-- plates -->
+  <circle cx="300" cy="410" r="34" fill="#f5f0e3"/>
+  <circle cx="300" cy="410" r="14" fill="#9aa98c"/>
+  <circle cx="500" cy="410" r="34" fill="#f5f0e3"/>
+  <circle cx="500" cy="410" r="14" fill="#caa86a"/>
+
+  <!-- glasses -->
+  <rect x="270" y="370" width="6" height="26" fill="#cfe0d6"/>
+  <rect x="470" y="370" width="6" height="26" fill="#cfe0d6"/>
+
+  <!-- chairs -->
+  <rect x="150" y="450" width="60" height="14" rx="4" fill="#4f5d47"/>
+  <rect x="590" y="450" width="60" height="14" rx="4" fill="#4f5d47"/>
+</svg>

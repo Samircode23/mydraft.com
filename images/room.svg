@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="rwall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#efe7d6"/>
+      <stop offset="100%" stop-color="#e3ded0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" fill="url(#rwall)"/>
+  <rect x="0" y="440" width="800" height="160" fill="#c9bb98"/>
+
+  <!-- window with lake view -->
+  <rect x="540" y="60" width="220" height="280" fill="#a9c2c9"/>
+  <rect x="540" y="60" width="220" height="280" fill="none" stroke="#5a564a" stroke-width="6"/>
+  <line x1="650" y1="60" x2="650" y2="340" stroke="#5a564a" stroke-width="4"/>
+  <polygon points="540,260 760,260 730,150 570,150" fill="#7d9cae" opacity="0.6"/>
+  <polygon points="540,200 700,120 760,200" fill="#9aa98c" opacity="0.4"/>
+
+  <!-- bed -->
+  <rect x="80" y="300" width="340" height="140" rx="10" fill="#ffffff" stroke="#cfc6ab" stroke-width="3"/>
+  <rect x="80" y="300" width="340" height="40" rx="10" fill="#7a8c6f"/>
+  <rect x="100" y="260" width="60" height="60" rx="8" fill="#f5f0e3" stroke="#cfc6ab" stroke-width="2"/>
+  <rect x="170" y="260" width="60" height="60" rx="8" fill="#f5f0e3" stroke="#cfc6ab" stroke-width="2"/>
+
+  <!-- bedside table + lamp -->
+  <rect x="430" y="370" width="60" height="70" fill="#9c8a5e"/>
+  <rect x="445" y="330" width="6" height="40" fill="#5a4a32"/>
+  <ellipse cx="448" cy="320" rx="26" ry="16" fill="#f3e2b0"/>
+
+  <!-- floor -->
+  <line x1="0" y1="500" x2="800" y2="500" stroke="#a4936a" stroke-width="2" opacity="0.4"/>
+  <line x1="0" y1="550" x2="800" y2="550" stroke="#a4936a" stroke-width="2" opacity="0.3"/>
+</svg>
